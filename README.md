@@ -1,31 +1,23 @@
 ```php
 <?php
 
-class SoftwareDeveloper
+class Developer
 {
     public function __construct(
         public string $name,
         public string $role,
         public string $location,
-        public array $languages,
-        public array $backend,
-        public array $databases,
-        public array $orm,
-        public array $frontend,
+        public array $stack,
         public array $tools
     ) {}
 }
 
-$shirsendu = new SoftwareDeveloper(
+$shirsendu = new Developer(
     'Shirsendu Mali',
     'Backend / Full Stack Developer',
-    'Kolkata, West Bengal, India',
-    ['PHP', 'TypeScript', 'JavaScript', 'SQL'],
-    ['Laravel', 'Node.js', 'Express.js'],
-    ['PostgreSQL', 'MySQL', 'MongoDB'],
-    ['Eloquent', 'Drizzle ORM', 'Mongoose'],
-    ['HTML', 'React', 'Tailwind CSS'],
-    ['Git', 'Docker', 'Postman', 'Swagger UI']
+    'Kolkata, India',
+    ['Laravel', 'Next.js', 'PHP', 'TypeScript', 'Node.js', 'MySQL', 'PostgreSQL', 'MongoDB'],
+    ['Docker', 'Git', 'Postman', 'Swagger']
 );
 
 ?>
